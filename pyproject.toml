@@ -7,7 +7,13 @@ name = "emulation-plan-scenarios"
 version = "1.0.0"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = ["mal-simulator==3.0.*", "pytest"]
+dependencies = [
+    "mal-simulator==3.0.*",
+    "Levenshtein",
+    "ipykernel",
+    "pytest",
+    "matplotlib",
+]
 authors = [
     { name = "Sandor Berglund", email = "sandorb@kth.se" }
 ]
